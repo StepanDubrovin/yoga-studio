@@ -1,22 +1,7 @@
-import { HeartPulse, ShieldCheck, Sparkles } from 'lucide-react';
-
 import { PageTitle } from '@/shared/ui/PageTitle';
 import { SectionWrapper } from '@/shared/ui/Wrapper';
 
-const advantages = [
-    {
-        title: 'Комфорт',
-        icon: Sparkles,
-    },
-    {
-        title: 'Квалификация инструкторов',
-        icon: ShieldCheck,
-    },
-    {
-        title: 'Укрепление здоровья',
-        icon: HeartPulse,
-    },
-];
+import { advantages } from '../model/advantage.data';
 
 export const AboutCenter = () => {
     return (

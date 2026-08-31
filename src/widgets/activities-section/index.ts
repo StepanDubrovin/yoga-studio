@@ -1,1 +1,1 @@
-export * from './ui/ActivitiesSection';
+export * from './ui/ActivitiesSection'
