@@ -6,12 +6,6 @@ export const Header = () => {
     return (
         <header className="sticky top-0 bg-[#9370DB] shadow-sm z-20">
             <nav className="flex flex-row justify-center py-3">
-                {/*<Image
-                        src={Logo}
-                        alt="Гармония движения"
-                        width={50}
-                        height={50}
-                    />*/}
                 <div className="flex gap-1">
                     {navItems.map((item) => (
                         <Link

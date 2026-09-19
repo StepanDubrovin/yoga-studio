@@ -1,6 +1,7 @@
 import Link from 'next/link';
 
 const navLinks = [
+    { label: 'Главная', href: '/' },
     { label: 'Занятия', href: '/classes' },
     { label: 'Расписание', href: '/schedule' },
     { label: 'Прайс', href: '/price' },

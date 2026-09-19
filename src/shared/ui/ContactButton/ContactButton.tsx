@@ -1,6 +1,6 @@
 import { ContactButtonProps } from './types';
 
-export const ContactButton = ({ href, icon, children }: ContactButtonProps) => {
+export const ContactButton = ({ href, children }: ContactButtonProps) => {
     return (
         <a
             href={href}
@@ -13,7 +13,6 @@ export const ContactButton = ({ href, icon, children }: ContactButtonProps) => {
       "
         >
             <span>{children}</span>
-            {icon}
         </a>
     );
 };
