@@ -1,24 +1,34 @@
 'use client';
 
-import { X } from 'lucide-react';
+import { Play, X } from 'lucide-react';
 import { useState } from 'react';
 
 export const FloatingVideo = () => {
-    const [isVisible, setIsVisible] = useState(true);
+    const [isOpen, setIsOpen] = useState(true);
 
-    if (!isVisible) {
-        return null;
+    if (!isOpen) {
+        return (
+            <button
+                type="button"
+                onClick={() => setIsOpen(true)}
+                aria-label="Открыть видео студии"
+                className="fixed bottom-4 right-4 z-40 inline-flex items-center gap-2 rounded-full bg-[#9370DB] px-4 py-2.5 text-sm font-semibold text-white shadow-lg shadow-[#9370DB]/30 ring-2 ring-white/90 transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#7f5fc1] hover:shadow-xl sm:bottom-5 sm:right-5"
+            >
+                <Play className="h-4 w-4 fill-current" />
+                <span>Видео</span>
+            </button>
+        );
     }
 
     return (
-        <div className="fixed bottom-4 right-4 z-50 w-40 overflow-hidden rounded-lg shadow-lg sm:w-52">
+        <div className="fixed bottom-4 right-4 z-40 w-36 overflow-hidden rounded-2xl bg-black shadow-xl ring-2 ring-white/80 transition-transform duration-300 hover:scale-[1.02] sm:bottom-5 sm:right-5 sm:w-48">
             <button
                 type="button"
-                onClick={() => setIsVisible(false)}
-                aria-label="Закрыть видео"
-                className="absolute right-1 top-1 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-black/50 text-white transition hover:bg-black/70"
+                onClick={() => setIsOpen(false)}
+                aria-label="Свернуть видео"
+                className="absolute right-2 top-2 z-10 flex h-7 w-7 items-center justify-center rounded-full bg-black/55 text-white backdrop-blur-sm transition hover:bg-black/75"
             >
-                <X size={16} />
+                <X size={15} />
             </button>
             <video
                 src="/videos/videoYoga.mp4"
@@ -27,7 +37,7 @@ export const FloatingVideo = () => {
                 muted
                 loop
                 playsInline
-                className="w-full rounded-lg"
+                className="block w-full"
             />
         </div>
     );

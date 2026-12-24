@@ -1,5 +1,9 @@
 import type { ReactNode } from 'react';
 
 export const SectionWrapper = ({ children }: { children: ReactNode }) => {
-    return <section className="w-full px-4 py-6 sm:px-6 md:py-8">{children}</section>;
+    return (
+        <section className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6 md:py-16 lg:py-20">
+            {children}
+        </section>
+    );
 };

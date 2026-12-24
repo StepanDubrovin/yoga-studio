@@ -1,10 +1,27 @@
 @import 'tailwindcss';
 
+@theme inline {
+    --font-sans: var(--font-nunito), ui-sans-serif, system-ui, sans-serif;
+    --font-serif: var(--font-lora), ui-serif, Georgia, serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
 html,
 body {
     margin: 0;
     padding: 0;
     height: 100%;
+}
+
+body {
+    font-family: var(--font-sans);
+    background-color: #ffffff;
+    color: #111827;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 * {

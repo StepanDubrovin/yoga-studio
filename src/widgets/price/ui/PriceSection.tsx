@@ -11,20 +11,27 @@ export const PriceSection = () => {
                 subtitle="Разовые занятия и абонементы для регулярных тренировок"
             />
 
-            <div className="grid grid-cols-1 gap-3 md:grid-cols-2">
-                <div className="flex-1">
-                    <div className="grid grid-cols-1 gap-3">
+            <div className="grid grid-cols-1 gap-6 lg:grid-cols-[1fr_2fr] lg:items-start">
+                <div>
+                    <h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-[#7654A8]">
+                        Разовые и индивидуальные
+                    </h3>
+                    <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3 lg:grid-cols-1">
                         {singlePrices.map((item) => (
                             <SinglePriceCard key={item.id} item={item} />
                         ))}
                     </div>
                 </div>
 
-                <div className="flex-1">
+                <div>
+                    <h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-[#7654A8]">
+                        Абонементы
+                    </h3>
                     <SubscriptionList items={subscriptions} />
                 </div>
             </div>
-            <div className="mt-6 flex justify-center">
+
+            <div className="mt-10 flex justify-center">
                 <SignUpClass />
             </div>
         </SectionWrapper>
