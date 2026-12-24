@@ -16,7 +16,7 @@ export const PriceSection = () => {
                     <h3 className="mb-3 text-xs font-semibold uppercase tracking-widest text-[#7654A8]">
                         Разовые и индивидуальные
                     </h3>
-                    <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3 lg:grid-cols-1">
+                    <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 lg:grid-cols-1">
                         {singlePrices.map((item) => (
                             <SinglePriceCard key={item.id} item={item} />
                         ))}
